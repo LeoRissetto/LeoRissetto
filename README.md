@@ -18,7 +18,7 @@
 ### Sobre mim
 
 <p>
-  Estudante de Engenharia de Computação na USP (penúltimo semestre) com foco em desenvolvimento de software. Tenho interesse especial em desenvolvimento Full Stack, Web, Mobile e Desktop. Busco oportunidades de estágio para aplicar meus conhecimentos técnicos em contextos reais, colaborar com equipes e continuar evoluindo como desenvolvedor.
+  Estudante de Engenharia de Computação na USP com foco em desenvolvimento de software. Tenho interesse especial em desenvolvimento Full Stack, Web, Mobile e Desktop.
 </p>
 
 ---
@@ -34,8 +34,8 @@
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LeoRissetto&show_icons=true&theme=default" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeoRissetto&layout=compact&theme=default" alt="Top Languages"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=LeoRissetto&show_icons=true&theme=default" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=LeoRissetto&layout=compact&theme=default" alt="Top Languages"/>
 </p>
     </td>
   </tr>
